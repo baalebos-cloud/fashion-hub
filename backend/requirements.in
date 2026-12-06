@@ -1,5 +1,5 @@
 fastapi==0.165.0
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
 gunicorn==27.0.1
 
 # Database
@@ -30,7 +30,7 @@ email-validator==2.4.0
 slowapi==0.1.10
 
 # HTTP client for provider integrations (payments/maps/delivery/KYC)
-httpx==0.28.1
+httpx==0.29.0
 # HTTP/2 for httpx: Apple's push notification service (APNs) only speaks HTTP/2
 h2==4.4.1
 # Reading NIN slips sent as PDFs: first page rendered to an image for the document check.
@@ -38,19 +38,19 @@ pypdfium2==5.15.2
 pillow==13.0.0
 
 # AI provider SDK
-anthropic==2.14.0
+anthropic==2.16.0
 google-genai==2.34.0
-google-cloud-aiplatform==2.10.0
+google-cloud-aiplatform==2.11.0
 
 # Object storage (S3-compatible: MinIO, DO Spaces, Hetzner Object Storage, etc.)
-boto3==1.44.12
+boto3==1.44.18
 
 # Testing
 pytest==9.2.0
 pytest-asyncio==1.5.0
 pytest-cov==7.1.0
-httpx==0.28.1
-faker==40.63.0
+httpx==0.29.0
+faker==40.69.0
 
 # Dev tooling
 ruff==0.17.6
